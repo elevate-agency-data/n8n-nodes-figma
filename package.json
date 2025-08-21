@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-figma",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Node N8N to interact with Figma",
   "keywords": [
     "n8n-community-node-package",
@@ -43,7 +43,7 @@
       "dist/credentials/FigmaOAuth2Api.credentials.js"
     ],
     "nodes": [
-      "dist/nodes/figma/figma.node.js"
+      "dist/nodes/Figma/Figma.node.js"
     ]
   },
  "devDependencies": {
