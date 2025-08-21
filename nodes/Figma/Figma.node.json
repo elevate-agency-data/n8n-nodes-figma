@@ -1,0 +1,20 @@
+{
+  "node": "n8n-nodes-figma.Figma",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Figma"
+  ],
+  "resources": {
+    "credentialDocumentation": [
+      {
+        "url": "https://www.figma.com/developers/api"
+      }
+    ],
+    "primaryDocumentation": [
+      {
+        "url": "https://www.figma.com/developers/api"
+      }
+    ]
+  }
+}
